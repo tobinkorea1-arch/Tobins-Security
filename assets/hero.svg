@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A16"/>
+      <stop offset="1" stop-color="#040616"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="65%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#1A5CFF" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#1A5CFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#1A5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E1530"/>
+      <stop offset="1" stop-color="#070B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <!-- abstract server racks -->
+  <g opacity="0.9">
+    <rect x="760" y="120" width="110" height="720" rx="16" fill="url(#rack)" stroke="#18244D"/>
+    <rect x="890" y="120" width="110" height="720" rx="16" fill="url(#rack)" stroke="#18244D"/>
+    <rect x="1020" y="120" width="110" height="720" rx="16" fill="url(#rack)" stroke="#18244D"/>
+    <rect x="1150" y="120" width="110" height="720" rx="16" fill="url(#rack)" stroke="#18244D"/>
+  </g>
+  <!-- led dots -->
+  <g fill="#BFD2FF" opacity="0.22">
+    <circle cx="820" cy="180" r="3"/>
+<circle cx="960" cy="180" r="3"/>
+<circle cx="1100" cy="180" r="3"/>
+<circle cx="1240" cy="180" r="3"/>
+<circle cx="1380" cy="180" r="3"/>
+<circle cx="1520" cy="180" r="3"/>
+<circle cx="1660" cy="180" r="3"/>
+<circle cx="1800" cy="180" r="3"/>
+<circle cx="820" cy="240" r="3"/>
+<circle cx="960" cy="240" r="3"/>
+<circle cx="1100" cy="240" r="3"/>
+<circle cx="1240" cy="240" r="3"/>
+<circle cx="1380" cy="240" r="3"/>
+<circle cx="1520" cy="240" r="3"/>
+<circle cx="1660" cy="240" r="3"/>
+<circle cx="1800" cy="240" r="3"/>
+<circle cx="820" cy="300" r="3"/>
+<circle cx="960" cy="300" r="3"/>
+<circle cx="1100" cy="300" r="3"/>
+<circle cx="1240" cy="300" r="3"/>
+<circle cx="1380" cy="300" r="3"/>
+<circle cx="1520" cy="300" r="3"/>
+<circle cx="1660" cy="300" r="3"/>
+<circle cx="1800" cy="300" r="3"/>
+<circle cx="820" cy="360" r="3"/>
+<circle cx="960" cy="360" r="3"/>
+<circle cx="1100" cy="360" r="3"/>
+<circle cx="1240" cy="360" r="3"/>
+<circle cx="1380" cy="360" r="3"/>
+<circle cx="1520" cy="360" r="3"/>
+<circle cx="1660" cy="360" r="3"/>
+<circle cx="1800" cy="360" r="3"/>
+<circle cx="820" cy="420" r="3"/>
+<circle cx="960" cy="420" r="3"/>
+<circle cx="1100" cy="420" r="3"/>
+<circle cx="1240" cy="420" r="3"/>
+<circle cx="1380" cy="420" r="3"/>
+<circle cx="1520" cy="420" r="3"/>
+<circle cx="1660" cy="420" r="3"/>
+<circle cx="1800" cy="420" r="3"/>
+<circle cx="820" cy="480" r="3"/>
+<circle cx="960" cy="480" r="3"/>
+<circle cx="1100" cy="480" r="3"/>
+<circle cx="1240" cy="480" r="3"/>
+<circle cx="1380" cy="480" r="3"/>
+<circle cx="1520" cy="480" r="3"/>
+<circle cx="1660" cy="480" r="3"/>
+<circle cx="1800" cy="480" r="3"/>
+<circle cx="820" cy="540" r="3"/>
+<circle cx="960" cy="540" r="3"/>
+<circle cx="1100" cy="540" r="3"/>
+<circle cx="1240" cy="540" r="3"/>
+<circle cx="1380" cy="540" r="3"/>
+<circle cx="1520" cy="540" r="3"/>
+<circle cx="1660" cy="540" r="3"/>
+<circle cx="1800" cy="540" r="3"/>
+<circle cx="820" cy="600" r="3"/>
+<circle cx="960" cy="600" r="3"/>
+<circle cx="1100" cy="600" r="3"/>
+<circle cx="1240" cy="600" r="3"/>
+<circle cx="1380" cy="600" r="3"/>
+<circle cx="1520" cy="600" r="3"/>
+<circle cx="1660" cy="600" r="3"/>
+<circle cx="1800" cy="600" r="3"/>
+<circle cx="820" cy="660" r="3"/>
+<circle cx="960" cy="660" r="3"/>
+<circle cx="1100" cy="660" r="3"/>
+<circle cx="1240" cy="660" r="3"/>
+<circle cx="1380" cy="660" r="3"/>
+<circle cx="1520" cy="660" r="3"/>
+<circle cx="1660" cy="660" r="3"/>
+<circle cx="1800" cy="660" r="3"/>
+  </g>
+  <!-- floor grid -->
+  <g opacity="0.25" stroke="#1B2A5A">
+    <line x1="0" y1="760" x2="1600" y2="760"/>
+<line x1="0" y1="778" x2="1600" y2="778"/>
+<line x1="0" y1="796" x2="1600" y2="796"/>
+<line x1="0" y1="814" x2="1600" y2="814"/>
+<line x1="0" y1="832" x2="1600" y2="832"/>
+<line x1="0" y1="850" x2="1600" y2="850"/>
+<line x1="0" y1="868" x2="1600" y2="868"/>
+<line x1="0" y1="886" x2="1600" y2="886"/>
+  </g>
+</svg>
